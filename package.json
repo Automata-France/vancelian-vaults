@@ -1,0 +1,25 @@
+{
+  "name": "vancelian-vaults",
+  "version": "0.1.0",
+  "description": "Vancelian on-chain vaults — ERC-4626 bearer tokens on Base",
+  "license": "Apache-2.0",
+  "private": false,
+  "scripts": {
+    "build": "forge build && hardhat compile",
+    "test": "forge test -vv",
+    "test:gas": "forge test --gas-report",
+    "fmt": "forge fmt",
+    "deploy:base-sepolia": "hardhat run scripts/deploy.ts --network baseSepolia",
+    "verify:base-sepolia": "hardhat verify --network baseSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.10",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0",
+    "typescript": "^5.4.0"
+  }
+}
